@@ -1,0 +1,9 @@
+{
+  "name": "HOBBY의 AI 서재",
+  "short_name": "HOBBY AI 서재",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#DDE5EF",
+  "theme_color": "#DDE5EF",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
